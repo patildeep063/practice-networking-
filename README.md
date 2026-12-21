@@ -1,45 +1,79 @@
-# NETWORKING LABS
+# 🌐 NETWORKING LABS
 
-## Hands-on Networking, Configuration & Troubleshooting
+### Hands-on Networking, Configuration & Troubleshooting
 
-Welcome to my networking lab repository! This project serves as a collection of practical networking exercises, configurations, and experiments carried out as part of my journey into computer networking.
+Welcome to my Networking Labs repository!
 
-The repository contains lab scenarios designed to explore how networks operate, how devices communicate, and how different networking technologies are configured in simulated environments.
+This repository is a collection of hands-on networking projects, practical lab exercises, configurations, and experiments developed as part of my journey into computer networking.
 
-## Objectives
+The main goal of this repository is to gain practical knowledge of networking concepts, understand how network devices communicate, and explore the configuration and troubleshooting of different networking technologies using simulated environments.
 
-- Gain practical experience with networking concepts and protocols.
-- Understand VLAN creation and network segmentation.
-- Configure DHCP and inter-VLAN communication.
-- Explore switch configurations and routing techniques.
-- Improve troubleshooting and problem-solving skills.
-- Build a foundation for advanced networking and cybersecurity studies.
+## 🎯 Objectives
 
-## Lab Contents
+- Develop practical knowledge of computer networking fundamentals.
+- Understand VLAN configuration and network segmentation.
+- Learn DHCP configuration and IP address management.
+- Configure inter-VLAN routing and network communication.
+- Explore switch configuration and routing concepts.
+- Understand trunking and access port configurations.
+- Practice network troubleshooting and problem-solving.
+- Build a strong foundation for advanced networking and cybersecurity.
 
-The current collection includes:
+## 🧪 Lab Contents
 
-- **Creating VLANs** – VLAN configuration and segmentation.
-- **DHCP with VLAN** – IP address allocation across VLANs.
-- **Switch Configuration** – Practical switch configuration exercises.
-- **Inter-VLAN Routing using Trunk Ports** – Communication between different VLANs.
-- **Inter-VLAN Routing without Trunk** – Exploring alternative inter-VLAN routing configurations.
+This repository currently includes the following practical networking labs:
 
-## Tools & Technologies
+| No. | Lab Name | Description |
+|-----|----------|-------------|
+| 01 | Creating VLANs | Creating and configuring VLANs for network segmentation. |
+| 02 | DHCP with VLAN | Configuring DHCP to assign IP addresses to different VLANs. |
+| 03 | Switch Configuration | Performing basic and practical switch configurations. |
+| 04 | Inter-VLAN Routing Using Trunk Ports | Enabling communication between VLANs using trunk links. |
+| 05 | Inter-VLAN Routing Without Trunk | Exploring alternative methods of inter-VLAN communication. |
 
-- PNETLab
-- Cisco Networking Devices
-- Virtual Network Environments
-- Network Simulation and Emulation
+## 🛠️ Tools & Technologies
 
-## Learning & Documentation
+The following tools and technologies are used throughout these labs:
 
-Each lab includes relevant network configurations and supporting files to document the practical implementation.
+- **PNETLab** – Network emulation and lab environment.
+- **Cisco Networking Devices** – Switches and routers.
+- **Virtual Network Environments** – Building and testing network topologies.
+- **Networking Protocols** – VLAN, DHCP, Ethernet, and routing protocols.
+- **CLI Configuration** – Configuring and managing network devices through command-line interfaces.
 
-This repository will continue to evolve as I explore new networking concepts, experiment with different configurations, and expand my technical knowledge.
+## 📚 Learning & Documentation
 
-## Disclaimer
+Each lab contains practical configurations, network topology information, and supporting documentation to explain the implementation.
 
-These labs are created for educational and experimental purposes. Results and configurations may differ depending on device images, software versions, and the environment being used.
+The repository is organized to make it easier to understand the purpose of each lab, follow the configuration process, and learn how different networking components work together.
 
-**Learning by building. Improving by troubleshooting. Growing through practice.**
+## 🚀 Future Plans
+
+I plan to expand this repository by adding more advanced networking labs, including:
+
+- Static and Dynamic Routing
+- OSPF Configuration
+- EIGRP Configuration
+- Access Control Lists (ACLs)
+- NAT and PAT Configuration
+- EtherChannel Configuration
+- Spanning Tree Protocol (STP)
+- Network Security Fundamentals
+- Advanced Network Troubleshooting
+
+## ⚠️ Disclaimer
+
+All labs and configurations in this repository are created strictly for educational and experimental purposes.
+
+Configurations and results may vary depending on the device images, software versions, and network simulation environment being used.
+
+## 🤝 Connect & Learn
+
+This repository represents my continuous learning journey in networking.
+
+I believe practical implementation, experimentation, and troubleshooting are essential to developing strong technical skills.
+
+**Learn by Doing | Configure by Practicing | Improve by Troubleshooting**
+
+---
+⭐ If you find these labs useful, feel free to explore the repository!
